@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Telegram Mini App</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <style>
+        /* រចនាបថបែប Soft UI / Dark Theme */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #181a1b;
+            color: #e8e6e3;
+            display: block;
+            text-align: center;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 400px;
+            margin: auto;
+            background: #222426;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+        }
+        h2 { color: #ffffff; font-size: 20px; margin-bottom: 10px; }
+        p { color: #b2aba1; font-size: 14px; margin-bottom: 30px; }
+        .btn {
+            display: inline-block;
+            background-color: #2480c2;
+            color: white;
+            padding: 14px 28px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: background 0.3s;
+            box-shadow: 0 4px 12px rgba(36,128,194,0.3);
+        }
+        .btn:hover { background-color: #1c669b; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>សូមស្វាគមន៍មកកាន់ហាងរបស់យើង</h2>
+    <p>សូមចុចប៊ូតុងខាងក្រោមដើម្បីបំពេញព័ត៌មានបញ្ជាទិញ</p>
+    <a href="LINK_GOOGLE_FORM_YOURS" target="_blank" class="btn">📝 បើកទម្រង់បញ្ជាទិញ</a>
+</div>
+
+<script>
+    // ប្រាប់ទៅ Telegram ថា Mini App នេះរៀបចំរួចរាល់ហើយ
+    window.Telegram.WebApp.ready();
+</script>
+</body>
+</html>
